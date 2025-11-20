@@ -35,8 +35,40 @@ INSERT INTO genres (Name) VALUES
 ('Rock'),
 ('Pop'),
 ('Jazz'),
-('Classical'),
 ('Hip-Hop'),
+('Classical'),
 ('Electronic'),
-('Reggae'),
-('Metal');
+('R&B');
+
+INSERT INTO artists (Name) VALUES
+('Daft Punk'),
+('Adele'),
+('Drake'),
+('Hans Zimmer'),
+('Coldplay');
+
+INSERT INTO albums (Title, ArtistId) VALUES
+('Random Access Memories', 1),
+('25', 2),
+('Scorpion', 3),
+('Inception OST', 4),
+('Parachutes', 5);
+
+INSERT INTO tracks (Name, AlbumId, GenreId, Milliseconds, UnitPrice) VALUES
+('Get Lucky', 1, 1, 240000, 0.99),
+('Instant Crush', 1, 1, 310000, 0.99),
+('Lose Yourself to Dance', 1, 1, 285000, 0.99),
+
+('Hello', 2, 2, 295000, 1.29),
+('Send My Love', 2, 2, 230000, 1.29),
+
+('Hotline Bling', 3, 4, 260000, 1.29),
+('God''s Plan', 3, 4, 250000, 1.29),
+('Nonstop', 3, 4, 240000, 1.29),
+
+('Time', 4, 5, 280000, 0.99),
+('Dream Is Collapsing', 4, 5, 160000, 0.99),
+
+('Yellow', 5, 1, 270000, 0.99),
+('Fix You', 5, 1, 300000, 0.99);
+
